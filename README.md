@@ -27,7 +27,7 @@ All thirteen modules are written and usable. The suite covers the full search li
 | [`search-content-writer`](docs/search-content-writer/README.md) | New in 1.1.0 | Writes, rewrites and audits a single page for any brand. Fact checks every claim, protects passages that already rank, and includes a local draft checker. |
 | `search-experience` | Ready | SXO. Reads the SERP backward to find page-type mismatch, derives the user stories behind a query, and scores the page per persona. |
 | `conversion-cro` | Ready | Finds the friction between traffic and leads using GA4, Clarity, and CRM data, then prescribes specific UX, UI, and CRO fixes. |
-| `ai-search-visibility` | Ready | Get cited in AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, and Copilot. Citation surfaces, llms.txt, entity signals, share of voice. |
+| `ai-search-visibility` | Ready | Get cited in AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, and Copilot. Citation surfaces, crawler access, entity signals, share of voice. |
 | `structured-data-engine` | Ready | JSON-LD, entity and knowledge-graph markup, and rich-result eligibility, tied to the SERP features worth winning. |
 | `authority-engine` | Ready | Backlink profile, anchor health, toxic-link triage, competitor link gap, and a prioritized digital-PR target list. |
 | `competitive-intelligence` | Ready | Competitor SEO, content, and SERP ownership, plus share of voice across classic and AI search. |
