@@ -38,11 +38,11 @@ Crawl the site's existing schema. Find pages with none, pages with invalid marku
 
 ### 2. Map schema to the feature worth winning
 
-For each target query, read the SERP. If it shows FAQ-style results, mark up FAQ. If it shows review stars, use Product or Review markup where honest. If breadcrumbs, use BreadcrumbList. Match the markup to the feature actually in play, not a generic checklist.
+For each target query, read the SERP. Do not plan around FAQ or HowTo results: Google stopped showing FAQ rich results on 7 May 2026 and no longer shows HowTo. If the SERP shows review stars, use Product or Review markup where honest. If breadcrumbs, use BreadcrumbList. Match the markup to the feature actually in play, not a generic checklist.
 
 ### 3. Generate valid JSON-LD
 
-Produce clean JSON-LD for the types the page warrants: Organization and the entity graph for the brand, Article or BlogPosting for content, Product and Offer for commercial pages, FAQPage where genuine questions and answers exist, BreadcrumbList for navigation, and Person for named authors. Prefer JSON-LD over inline formats. Use a @graph to connect entities on a page rather than scattering disconnected blocks.
+Produce clean JSON-LD for the types the page warrants: Organization and the entity graph for the brand, Article or BlogPosting for content, Product and Offer for commercial pages, BreadcrumbList for navigation, and Person for named authors. Prefer JSON-LD over inline formats. Use a @graph to connect entities on a page rather than scattering disconnected blocks. FAQPage is still valid schema and can stay where the page has a visible FAQ, but treat it as optional and do not promise extra search space or AI citations from it.
 
 ### 4. Build the entity, not just the page
 
