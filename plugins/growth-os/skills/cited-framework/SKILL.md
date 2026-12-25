@@ -43,7 +43,7 @@ How the brand's content and entities are structured so a machine can understand 
 
 ### T, Technical Foundation
 
-Whether the infrastructure lets AI crawlers reach, render, and read the content. Audit crawl access for AI agents, rendering, speed, schema infrastructure, and the llms.txt and robots posture. The gap to find: content the engines cannot get to or parse.
+Whether the infrastructure lets AI crawlers reach, render, and read the content. Audit crawl access for AI agents, rendering, speed, schema infrastructure, indexing in Google and Bing, and the robots posture. Do not score a missing llms.txt as a gap: Google says its Search does not use the file, so it is optional. The gap to find: content the engines cannot get to or parse.
 
 ### E, Evidence-Rich Extraction
 
