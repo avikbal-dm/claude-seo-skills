@@ -44,11 +44,11 @@ For every prompt where your content covers the topic but you are not cited, flag
 
 ### 3. Restructure for extraction
 
-AI engines lift clean, self-contained passages. Lead each section with a direct answer in roughly 40 to 60 words that stands alone. Use clear headings phrased as the questions buyers ask. Keep the answer near the top, before the context. A page that buries its answer in paragraph nine does not get pulled.
+AI engines lift clean, self-contained passages. Match the title, H1 and opening to the question buyers ask, since that match has the strongest support in 2026 citation research. Answer the main question near the top in a short passage that stands alone, and answer any question heading directly below it. Use question headings only for real questions. Do not split text into fragments, add filler FAQs or repeat the same answer in several boxes: comparisons of pages on the same site found no citation gain from FAQ blocks. Use `search-content-writer` for the prose. Keep the answer near the top, before the context. A page that buries its answer in paragraph nine does not get pulled.
 
 ### 4. Make it safe to cite
 
-Engines prefer verifiable, attributable material. Add original data, current-year statistics with named sources, and first-hand expertise. Adding real statistics is one of the strongest citation levers there is. Never invent a number to win a citation. Cite a real source or run the research, because a fabricated stat is a credibility bomb with your name on it.
+Engines prefer verifiable, attributable material. Add original data, current-year statistics with named sources, and first-hand expertise. Verified, dated statistics have moderate support as a citation factor. The often-quoted 40% gain came from a small simulation, so do not present it as an expected result. Clear prices, specifications, comparisons and genuine update dates also did well in controlled tests. Never invent a number to win a citation. Cite a real source or run the research, because a fabricated stat is a credibility bomb with your name on it.
 
 ### 5. Strengthen the entity
 
@@ -56,7 +56,7 @@ Engines cite sources they can confidently identify. Build the entity: consistent
 
 ### 6. Fix crawler access
 
-Confirm AI crawlers can reach and read the content. Check robots posture for AI agents, rendering, and add or maintain an llms.txt that points engines at your best material. Content the engines cannot fetch cannot be cited.
+Confirm AI crawlers can reach and read the content. Check robots posture for AI agents, rendering, and confirm key pages are indexed in Google and Bing. An llms.txt file is optional: Google says its Search does not use it, and there is no good evidence that it raises citations elsewhere. Content the engines cannot fetch cannot be cited.
 
 ### 7. Optimize per platform, not in general
 
