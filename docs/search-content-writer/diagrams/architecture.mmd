@@ -1,0 +1,19 @@
+flowchart TB
+  REQ["Request<br/>topic, draft or URL"]
+  BP["Brand profile<br/>private, one per brand"]
+  DATA["Connected data<br/>Search Console, keywords,<br/>analytics, web search"]
+  subgraph SK[" "]
+    CORE["<b>search-content-writer</b><br/>SKILL.md: priority order,<br/>3 modes, 7 steps"]
+    REF["references/<br/>research, writing,<br/>search rules, delivery"]
+    CHK["scripts/check_draft.py<br/>pattern check, runs locally"]
+    EV["references/evidence.md<br/>why each rule exists"]
+    CORE -->|"loads when needed"| REF
+    CORE -->|"runs on the draft"| CHK
+    REF -.->|"backed by"| EV
+  end
+  REQ --> CORE
+  BP --> CORE
+  DATA --> CORE
+  CHK --> PAGE["Page, rewrite or audit"]
+  REF --> PAGE
+  PAGE --> HAND["Handover<br/>gaps, reviewer,<br/>review dates"]
