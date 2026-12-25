@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "The Growth Operating System by Avik Bal. Original Claude agent skills that run SEO and growth decisions off real data and actual leads.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {

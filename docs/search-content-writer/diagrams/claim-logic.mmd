@@ -1,0 +1,11 @@
+flowchart TD
+  A["A checkable claim"] --> P{"Is it about<br/>the brand's product?"}
+  P -->|"Yes"| L{"Listed as live in<br/>the brand profile?"}
+  L -->|"No"| X["Leave it out,<br/>tell the user"]
+  L -->|"Yes"| KEEP["Keep it"]
+  P -->|"No"| S{"Confirmed by the user or<br/>a source you opened?"}
+  S -->|"Yes"| N{"Does the source say<br/>exactly this?"}
+  N -->|"Yes"| KEEP2["Keep it, with<br/>source and year"]
+  N -->|"Narrower"| RW["Rewrite to match<br/>the source"]
+  S -->|"Not found"| V["Mark it verify<br/>and list it"]
+  S -->|"Contradicted or invented"| DEL["Delete it"]

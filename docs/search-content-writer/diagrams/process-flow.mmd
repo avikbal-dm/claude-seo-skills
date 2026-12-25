@@ -1,0 +1,18 @@
+flowchart TD
+  A(["Request"]) --> M{"Which mode?"}
+  M -->|"Audit"| AU["Read the full page<br/>and its search data"]
+  AU --> AR(["Verdict, evidence,<br/>prioritised fixes"])
+  M -->|"Write or rewrite"| B["1. Load the brand profile"]
+  B --> C["2. Research the question,<br/>rivals and AI answers"]
+  C --> G1{"Does the page<br/>add something?"}
+  G1 -->|"No"| S1(["Stop and tell the user"])
+  G1 -->|"Yes"| D["3. Set the goal,<br/>ask for proof"]
+  D --> E["4. Draft"]
+  E --> F["5. Check every fact"]
+  F --> H["6. Edit and run the checker"]
+  H --> G2{"Any open gaps?"}
+  G2 -->|"Yes"| S2(["Deliver as a draft,<br/>gaps listed"])
+  G2 -->|"No"| I["7. Deliver with sign-off list"]
+  I --> R["Human review and publish"]
+  R --> K["Review at day 7, 28 and 90"]
+  K -->|"Results feed the next rewrite"| C

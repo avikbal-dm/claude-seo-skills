@@ -4,7 +4,7 @@ Original Claude agent skills that run SEO and growth off real data and actual le
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status](https://img.shields.io/badge/status-stable-brightgreen)
-![Modules](https://img.shields.io/badge/modules-12-blue)
+![Modules](https://img.shields.io/badge/modules-13-blue)
 ![Claude Agent Skills](https://img.shields.io/badge/Claude-Agent%20Skills-da7756)
 
 ## Why it exists
@@ -13,9 +13,9 @@ Rankings and traffic are inputs. Leads and revenue are the output. A page that r
 
 The framing comes from my book, *CITED: The Growth Operating System for AI Search*. Search now splits across blue links and AI answers. This suite is built for both, and for the part that actually pays the bills: turning demand into qualified pipeline.
 
-## The twelve modules
+## The thirteen modules
 
-All twelve modules are written and usable. The suite covers the full search lifecycle plus AEO, GEO, SXO, E-E-A-T, CRO, and lead-tied reporting, with the CITED framework audit tying it to the book.
+All thirteen modules are written and usable. The suite covers the full search lifecycle plus AEO, GEO, SXO, E-E-A-T, CRO, and lead-tied reporting, with the CITED framework audit tying it to the book.
 
 | Module | Status | What it does |
 | --- | --- | --- |
@@ -24,6 +24,7 @@ All twelve modules are written and usable. The suite covers the full search life
 | `technical-foundation` | Ready | Crawl, index, render, and Core Web Vitals from field data, with deploy-time drift checks so wins do not regress. Programmatic checks included. |
 | `search-demand-map` | Ready | Keyword, intent, SERP-feature, and topic-cluster mapping scored by lead value and buying stage, not raw volume. |
 | `content-engine` | Ready | Gap analysis against real competitors, E-E-A-T and citability, publishing sequence by time-to-rank, multimodal briefs, scored against pipeline. |
+| [`search-content-writer`](docs/search-content-writer/README.md) | New in 1.1.0 | Writes, rewrites and audits a single page for any brand. Fact checks every claim, protects passages that already rank, and includes a local draft checker. |
 | `search-experience` | Ready | SXO. Reads the SERP backward to find page-type mismatch, derives the user stories behind a query, and scores the page per persona. |
 | `conversion-cro` | Ready | Finds the friction between traffic and leads using GA4, Clarity, and CRM data, then prescribes specific UX, UI, and CRO fixes. |
 | `ai-search-visibility` | Ready | Get cited in AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, and Copilot. Citation surfaces, llms.txt, entity signals, share of voice. |
@@ -34,7 +35,7 @@ All twelve modules are written and usable. The suite covers the full search life
 
 ## How the suite fits together
 
-The modules pass work to each other. A `growth-audit` produces a prioritized plan and hands the technical items to `technical-foundation`, the demand gaps to `search-demand-map`, the page friction to `conversion-cro`, and the tracking to `growth-intelligence`. You can run any one alone, or chain them into a full engagement.
+The modules pass work to each other. A `growth-audit` produces a prioritized plan and hands the technical items to `technical-foundation`, the demand gaps to `search-demand-map`, the page friction to `conversion-cro`, and the tracking to `growth-intelligence`. `content-engine` decides what to publish and `search-content-writer` writes the page. You can run any one alone, or chain them into a full engagement.
 
 ## Speed to results
 

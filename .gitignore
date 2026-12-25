@@ -1,0 +1,7 @@
+# Private brand profiles must never be committed
+brand-profile.md
+*.brand-profile.md
+
+__pycache__/
+*.pyc
+.DS_Store
